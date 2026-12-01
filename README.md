@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Sua árvore com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/)
+[![Sua árvore com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/index.html)
 
 ## O que é
 
@@ -67,4 +67,4 @@ As regras mudaram. A Itália limitou a cidadania por descendência em 2025 (Decr
 
 ---
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/index.html)
