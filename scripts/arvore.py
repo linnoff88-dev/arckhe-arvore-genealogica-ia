@@ -179,7 +179,7 @@ def rotulo(p, lang):
 def mermaid(pessoas, lang="pt", so_confirmados=False):
     vivos = {k: p for k, p in pessoas.items() if not so_confirmados or p["status"] == "CONFIRMADO"}
     out = ["flowchart TD",
-           "  classDef conf fill:#1f2937,stroke:#E2A23B,stroke-width:2px,color:#f9fafb",
+           "  classDef conf fill:#1f2937,stroke:#6C67BD,stroke-width:2px,color:#f9fafb",
            "  classDef hip fill:#111827,stroke:#9ca3af,stroke-width:1px,stroke-dasharray:5 4,color:#d1d5db"]
     for k, p in vivos.items():
         out.append(f'  {k}["{rotulo(p, lang)}"]')
@@ -197,9 +197,9 @@ PAGINA = """<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title>
 <style>
-body{{margin:0;background:#0c0c10;color:#e5e7eb;font-family:system-ui,sans-serif;padding:16px}}
+body{{margin:0;background:#0a0a14;color:#e5e7eb;font-family:system-ui,sans-serif;padding:16px}}
 h1{{font-size:20px;margin:0 0 4px}} p{{color:#9ca3af;margin:0 0 12px;font-size:14px}}
-.av{{background:#1c1917;border-left:3px solid #E2A23B;padding:8px 12px;margin:0 0 12px;font-size:13px}}
+.av{{background:#1c1917;border-left:3px solid #6C67BD;padding:8px 12px;margin:0 0 12px;font-size:13px}}
 .av li{{margin:2px 0}} .mermaid{{overflow:auto}}
 </style></head><body>
 <h1>{titulo}</h1>

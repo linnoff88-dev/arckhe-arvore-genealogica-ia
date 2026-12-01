@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your family tree with AI](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Your family tree with AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
 ## What it is
 
@@ -10,9 +10,9 @@ This is a free guide to building your family tree using an AI chat (ChatGPT, Cla
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
-ðŸŽ¬ Video (what works and where AI invents relatives, in Portuguese): **https://linnoff88-dev.github.io/
+ðŸŽ¬ Video (what works and where AI invents relatives, in Portuguese): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
 ## The rule
 
@@ -38,7 +38,7 @@ Every new person added to the tree needs a record with **name + date + place** t
 | # | Step | Command / file | Who |
 |---|---|---|---|
 | 1 | Interview the family and gather papers from home | [`prompts/01-entrevista-familia.md`](prompts/01-entrevista-familia.md) | ðŸ§  you + AI chat |
-| 2 | Organize everything in a table with `source` and `status` | prompt 2 on the [guide](https://linnoff88-dev.github.io/ â†’ `my-family.csv` | ðŸ§  you + AI chat |
+| 2 | Organize everything in a table with `source` and `status` | prompt 2 on the [guide](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/ â†’ `my-family.csv` | ðŸ§  you + AI chat |
 | 3 | Transcribe and translate old documents (photo) | [`prompts/03-ler-documento-antigo.md`](prompts/03-ler-documento-antigo.md) | ðŸ§  you + AI chat |
 | 4 | Find out where to search and open each link | [`prompts/04-onde-procurar.md`](prompts/04-onde-procurar.md) + [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | ðŸ§  you |
 | 5 | Research with evidence (direct link, or HYPOTHESIS) | [`prompts/05-pesquisa-com-prova.md`](prompts/05-pesquisa-com-prova.md) | ðŸ§  you + chat with browsing |
@@ -50,7 +50,7 @@ Every new person added to the tree needs a record with **name + date + place** t
 ## Run the script
 
 ```bash
-git clone https://github.com/linnoff88-dev/arvore-genealogica-ia
+git clone https://github.com/linnoff88-dev/arckhe-arvore-genealogica-ia
 cd arvore-genealogica-ia
 python3 scripts/arvore.py modelos/people.csv --output example.html         # fictional family
 python3 scripts/arvore.py my-family.csv --only-confirmed --output only-proof.html

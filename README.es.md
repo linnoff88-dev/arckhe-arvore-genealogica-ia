@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Tu êÂ¡rbol con IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Tu êÂ¡rbol con IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
 ## QuêÂ© es
 
@@ -10,9 +10,9 @@ Esta es una guêÂ­a gratuita para armar el êÂ¡rbol genealêÂ³gico d
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (pêÂ¡gina de presentaciêÂ³n + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (pêÂ¡gina de presentaciêÂ³n + paso a paso): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
-ê°Å¸Å½Â¬ Video (quêÂ© funciona y dêÂ³nde la IA inventa parientes, en portuguêÂ©s): **https://linnoff88-dev.github.io/
+ê°Å¸Å½Â¬ Video (quêÂ© funciona y dêÂ³nde la IA inventa parientes, en portuguêÂ©s): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
 ## La regla
 
@@ -38,7 +38,7 @@ Toda persona nueva en el êÂ¡rbol necesita un registro con **nombre + fecha 
 | # | Paso | Comando / archivo | QuiêÂ©n |
 |---|---|---|---|
 | 1 | Entrevistar a la familia y reunir los documentos de la casa | [`prompts/01-entrevista-familia.md`](prompts/01-entrevista-familia.md) | ê°Å¸Â§Â  têÂº + chat de IA |
-| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guêÂ­a](https://linnoff88-dev.github.io/ ê¢â â `mi-familia.csv` | ê°Å¸Â§Â  têÂº + chat de IA |
+| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guêÂ­a](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/ ê¢â â `mi-familia.csv` | ê°Å¸Â§Â  têÂº + chat de IA |
 | 3 | Transcribir y traducir documentos antiguos (foto) | [`prompts/03-ler-documento-antigo.md`](prompts/03-ler-documento-antigo.md) | ê°Å¸Â§Â  têÂº + chat de IA |
 | 4 | Descubrir dêÂ³nde buscar y abrir cada enlace | [`prompts/04-onde-procurar.md`](prompts/04-onde-procurar.md) + [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | ê°Å¸Â§Â  têÂº |
 | 5 | Investigar con pruebas (enlace directo o HIPêâTESIS) | [`prompts/05-pesquisa-com-prova.md`](prompts/05-pesquisa-com-prova.md) | ê°Å¸Â§Â  têÂº + chat con navegaciêÂ³n |
@@ -50,7 +50,7 @@ Toda persona nueva en el êÂ¡rbol necesita un registro con **nombre + fecha 
 ## Ejecutar el script
 
 ```bash
-git clone https://github.com/linnoff88-dev/arvore-genealogica-ia
+git clone https://github.com/linnoff88-dev/arckhe-arvore-genealogica-ia
 cd arvore-genealogica-ia
 python3 scripts/arvore.py modelos/personas.csv --salida ejemplo.html       # familia ficticia
 python3 scripts/arvore.py mi-familia.csv --solo-confirmados --salida solo-pruebas.html
