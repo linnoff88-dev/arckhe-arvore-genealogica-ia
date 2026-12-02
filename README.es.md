@@ -71,4 +71,4 @@ Las reglas cambiaron. Italia limitêÂ³ la ciudadanêÂ­a por descendencia
 
 ---
 
-Contenido abierto y gratuito êÂ· [ARCKHê AI](https://ARCKHê AI)
+Contenido abierto y gratuito êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
