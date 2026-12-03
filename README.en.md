@@ -71,4 +71,4 @@ The rules have changed. Italy limited citizenship by descent in 2025 (Decree-Law
 
 ---
 
-Open and free content Â· [ARCKHÉ AI](https://ARCKHÉ AI)
+Open and free content Â· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
