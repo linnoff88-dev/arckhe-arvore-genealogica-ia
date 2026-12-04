@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your family tree with AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
+[![Your family tree with AI](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
 
 ## What it is
 

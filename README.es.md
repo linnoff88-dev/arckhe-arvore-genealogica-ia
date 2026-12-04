@@ -1,56 +1,56 @@
-# ê°Å¸ÅÂ³ êÂrbol genealêÂ³gico con IA
+# 🌳 Árbol genealógico con IA
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu êÂ¡rbol con IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
+[![Tu árbol con IA](guia/assets/banner-es.jpg)](https://inematds.github.io/arvore-genealogica-ia/guia/es/)
 
-## QuêÂ© es
+## Qué es
 
-Esta es una guêÂ­a gratuita para armar el êÂ¡rbol genealêÂ³gico de tu familia usando correctamente un chat de IA (ChatGPT, Claude, Gemini). Explica quêÂ© acierta el video viral êÂ«ChatGPT encuentra a tus familiaresêÂ» y dêÂ³nde la IA inventa personas. Incluye 8 prompts listos para usar que obligan a la IA a mostrar las pruebas, una lista de archivos donde investigar de verdad y una lista de verificaciêÂ³n para confirmar cada nombre. Para usarla, solo necesitas un chat de IA y, si quieres dibujar el êÂ¡rbol, Python 3.
+Esta es una guía gratuita para armar el árbol genealógico de tu familia usando correctamente un chat de IA (ChatGPT, Claude, Gemini). Explica qué acierta el video viral «ChatGPT encuentra a tus familiares» y dónde la IA inventa personas. Incluye 8 prompts listos para usar que obligan a la IA a mostrar las pruebas, una lista de archivos donde investigar de verdad y una lista de verificación para confirmar cada nombre. Para usarla, solo necesitas un chat de IA y, si quieres dibujar el árbol, Python 3.
 
-## ê°Å¸ââ GuêÂ­a de uso
+## 📖 Guía de uso
 
-GuêÂ­a completa (pêÂ¡gina de presentaciêÂ³n + paso a paso): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
+Guía completa (página de presentación + paso a paso): **https://inematds.github.io/arvore-genealogica-ia/guia/es/**
 
-ê°Å¸Å½Â¬ Video (quêÂ© funciona y dêÂ³nde la IA inventa parientes, en portuguêÂ©s): **https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/
+🎬 Video (qué funciona y dónde la IA inventa parientes, en portugués): **https://inematds.github.io/arvore-genealogica-ia/videos/**
 
 ## La regla
 
 > **La IA no es la detective. Es tu asistente. Quien confirma es el documento.**
 
-Toda persona nueva en el êÂ¡rbol necesita un registro con **nombre + fecha + lugar** que têÂº mismo hayas abierto. Lo demêÂ¡s queda marcado como **HIPêâTESIS**.
+Toda persona nueva en el árbol necesita un registro con **nombre + fecha + lugar** que tú mismo hayas abierto. Lo demás queda marcado como **HIPÓTESIS**.
 
-## QuêÂ© incluye
+## Qué incluye
 
-> Los prompts y documentos de `prompts/` y `docs/` estêÂ¡n en portuguêÂ©s (la pêÂ¡gina de la guêÂ­a trae todos los prompts en espaêÂ±ol).
+> Los prompts y documentos de `prompts/` y `docs/` están en portugués (la página de la guía trae todos los prompts en español).
 
-| Carpeta | QuêÂ© es |
+| Carpeta | Qué es |
 |---|---|
-| [`docs/mito-verdade.md`](docs/mito-verdade.md) | Las 4 solicitudes del video viral, una por una: quêÂ© funciona y por quêÂ© la IA inventa familiares. |
-| [`prompts/`](prompts/) | 8 prompts listos para usar: entrevista, tabla, leer un documento antiguo, dêÂ³nde buscar, investigaciêÂ³n con pruebas, auditar una respuesta, ciudadanêÂ­a, êÂ¡rbol visual. |
-| [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | Archivos reales: FamilySearch, registro civil (copia êÂ­ntegra), parroquias, archivos, Museu da ImigraêÂ§êÂ£o, Hemeroteca, Antenati, Digitarq, Matricula, ADN. |
-| [`docs/checklist-conferencia.md`](docs/checklist-conferencia.md) | QuêÂ© confirmar antes de incluir a alguien en el êÂ¡rbol y las seêÂ±ales de invenciêÂ³n. |
-| [`scripts/arvore.py`](scripts/arvore.py) | Transforma la tabla CSV en un êÂ¡rbol visual (HTML), con verificaciêÂ³n automêÂ¡tica. |
-| [`modelos/personas.csv`](modelos/personas.csv) | Tabla de ejemplo en espaêÂ±ol (familia ficticia); PT: `pessoas.csv`, EN: `people.csv`. |
+| [`docs/mito-verdade.md`](docs/mito-verdade.md) | Las 4 solicitudes del video viral, una por una: qué funciona y por qué la IA inventa familiares. |
+| [`prompts/`](prompts/) | 8 prompts listos para usar: entrevista, tabla, leer un documento antiguo, dónde buscar, investigación con pruebas, auditar una respuesta, ciudadanía, árbol visual. |
+| [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | Archivos reales: FamilySearch, registro civil (copia íntegra), parroquias, archivos, Museu da Imigração, Hemeroteca, Antenati, Digitarq, Matricula, ADN. |
+| [`docs/checklist-conferencia.md`](docs/checklist-conferencia.md) | Qué confirmar antes de incluir a alguien en el árbol y las señales de invención. |
+| [`scripts/arvore.py`](scripts/arvore.py) | Transforma la tabla CSV en un árbol visual (HTML), con verificación automática. |
+| [`modelos/personas.csv`](modelos/personas.csv) | Tabla de ejemplo en español (familia ficticia); PT: `pessoas.csv`, EN: `people.csv`. |
 
 ## El proceso, de principio a fin
 
-| # | Paso | Comando / archivo | QuiêÂ©n |
+| # | Paso | Comando / archivo | Quién |
 |---|---|---|---|
-| 1 | Entrevistar a la familia y reunir los documentos de la casa | [`prompts/01-entrevista-familia.md`](prompts/01-entrevista-familia.md) | ê°Å¸Â§Â  têÂº + chat de IA |
-| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guêÂ­a](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/ ê¢â â `mi-familia.csv` | ê°Å¸Â§Â  têÂº + chat de IA |
-| 3 | Transcribir y traducir documentos antiguos (foto) | [`prompts/03-ler-documento-antigo.md`](prompts/03-ler-documento-antigo.md) | ê°Å¸Â§Â  têÂº + chat de IA |
-| 4 | Descubrir dêÂ³nde buscar y abrir cada enlace | [`prompts/04-onde-procurar.md`](prompts/04-onde-procurar.md) + [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | ê°Å¸Â§Â  têÂº |
-| 5 | Investigar con pruebas (enlace directo o HIPêâTESIS) | [`prompts/05-pesquisa-com-prova.md`](prompts/05-pesquisa-com-prova.md) | ê°Å¸Â§Â  têÂº + chat con navegaciêÂ³n |
-| 6 | Auditar listas que la IA ya proporcionêÂ³ (chat nuevo) | [`prompts/06-auditar-resposta.md`](prompts/06-auditar-resposta.md) | ê°Å¸Â§Â  têÂº + chat de IA |
-| 7 | Confirmar cada persona nueva | [`docs/checklist-conferencia.md`](docs/checklist-conferencia.md) | ê°Å¸Â§Â  têÂº |
-| 8 | (Si quieres) lista de documentos para la ciudadanêÂ­a | [`prompts/07-cidadania-documentos.md`](prompts/07-cidadania-documentos.md) ê¢â â consulado | ê°Å¸Â§Â  têÂº |
-| 9 | Dibujar el êÂ¡rbol con verificaciêÂ³n automêÂ¡tica | `python3 scripts/arvore.py mi-familia.csv --salida mi-arbol.html` | ê¢Å¡â¢ê¯Â¸Â script |
+| 1 | Entrevistar a la familia y reunir los documentos de la casa | [`prompts/01-entrevista-familia.md`](prompts/01-entrevista-familia.md) | 🧠 tú + chat de IA |
+| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guía](https://inematds.github.io/arvore-genealogica-ia/guia/es/#guia) → `mi-familia.csv` | 🧠 tú + chat de IA |
+| 3 | Transcribir y traducir documentos antiguos (foto) | [`prompts/03-ler-documento-antigo.md`](prompts/03-ler-documento-antigo.md) | 🧠 tú + chat de IA |
+| 4 | Descubrir dónde buscar y abrir cada enlace | [`prompts/04-onde-procurar.md`](prompts/04-onde-procurar.md) + [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | 🧠 tú |
+| 5 | Investigar con pruebas (enlace directo o HIPÓTESIS) | [`prompts/05-pesquisa-com-prova.md`](prompts/05-pesquisa-com-prova.md) | 🧠 tú + chat con navegación |
+| 6 | Auditar listas que la IA ya proporcionó (chat nuevo) | [`prompts/06-auditar-resposta.md`](prompts/06-auditar-resposta.md) | 🧠 tú + chat de IA |
+| 7 | Confirmar cada persona nueva | [`docs/checklist-conferencia.md`](docs/checklist-conferencia.md) | 🧠 tú |
+| 8 | (Si quieres) lista de documentos para la ciudadanía | [`prompts/07-cidadania-documentos.md`](prompts/07-cidadania-documentos.md) → consulado | 🧠 tú |
+| 9 | Dibujar el árbol con verificación automática | `python3 scripts/arvore.py mi-familia.csv --salida mi-arbol.html` | ⚙️ script |
 
 ## Ejecutar el script
 
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-arvore-genealogica-ia
+git clone https://github.com/inematds/arvore-genealogica-ia
 cd arvore-genealogica-ia
 python3 scripts/arvore.py modelos/personas.csv --salida ejemplo.html       # familia ficticia
 python3 scripts/arvore.py mi-familia.csv --solo-confirmados --salida solo-pruebas.html
@@ -58,17 +58,17 @@ python3 -m unittest discover tests                                        # 15 p
 py scripts\arvore.py mi-familia.csv --salida mi-arbol.html               # Windows (PowerShell)
 ```
 
-El script tambiêÂ©n lee columnas en espaêÂ±ol (`id,nombre,nacimiento,lugar_nacimiento,padre_id,madre_id,fuente,estado,nota`, `CONFIRMADO`/`HIPêâTESIS`) y responde en espaêÂ±ol ê¢â¬â ver `modelos/personas.csv`.
+El script también lee columnas en español (`id,nombre,nacimiento,lugar_nacimiento,padre_id,madre_id,fuente,estado,nota`, `CONFIRMADO`/`HIPÓTESIS`) y responde en español — ver `modelos/personas.csv`.
 
 El script no tiene dependencias (solo Python 3); el HTML generado necesita internet para dibujarse. Avisa cuando:
-- una persona estêÂ¡ **CONFIRMADO sin fuente**, o con una fuente genêÂ©rica (solo la direcciêÂ³n del sitio), y la degrada a HIPêâTESIS;
+- una persona está **CONFIRMADO sin fuente**, o con una fuente genérica (solo la dirección del sitio), y la degrada a HIPÓTESIS;
 - un `padre_id`/`madre_id` no existe en la tabla;
-- el padre o la madre tendrêÂ­a menos de 12 o mêÂ¡s de 70 aêÂ±os cuando naciêÂ³ el hijo.
+- el padre o la madre tendría menos de 12 o más de 70 años cuando nació el hijo.
 
-## CiudadanêÂ­a: atenciêÂ³n
+## Ciudadanía: atención
 
-Las reglas cambiaron. Italia limitêÂ³ la ciudadanêÂ­a por descendencia en 2025 (Decreto-Ley 36/2025, convertido en Ley 74/2025), y Portugal cambiêÂ³ la Ley de Nacionalidad en 2025ê¢â¬â2026, con partes cuestionadas ante el Tribunal Constitucional (informaciêÂ³n verificada en noviembre de 2026). Esta guêÂ­a no ofrece asesorêÂ­a legal: confirma la informaciêÂ³n en el consulado o con un abogado especialista.
+Las reglas cambiaron. Italia limitó la ciudadanía por descendencia en 2025 (Decreto-Ley 36/2025, convertido en Ley 74/2025), y Portugal cambió la Ley de Nacionalidad en 2025–2026, con partes cuestionadas ante el Tribunal Constitucional (información verificada en noviembre de 2026). Esta guía no ofrece asesoría legal: confirma la información en el consulado o con un abogado especialista.
 
 ---
 
-Contenido abierto y gratuito êÂ· [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia)
