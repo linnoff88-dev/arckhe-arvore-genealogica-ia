@@ -38,7 +38,7 @@ Toda persona nueva en el árbol necesita un registro con **nombre + fecha + luga
 | # | Paso | Comando / archivo | Quién |
 |---|---|---|---|
 | 1 | Entrevistar a la familia y reunir los documentos de la casa | [`prompts/01-entrevista-familia.md`](prompts/01-entrevista-familia.md) | 🧠 tú + chat de IA |
-| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guía](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/es/#guia) → `mi-familia.csv` | 🧠 tú + chat de IA |
+| 2 | Organizar todo en una tabla con `fuente` y `estado` | prompt 2 de la [guía](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/es/#guia/) → `mi-familia.csv` | 🧠 tú + chat de IA |
 | 3 | Transcribir y traducir documentos antiguos (foto) | [`prompts/03-ler-documento-antigo.md`](prompts/03-ler-documento-antigo.md) | 🧠 tú + chat de IA |
 | 4 | Descubrir dónde buscar y abrir cada enlace | [`prompts/04-onde-procurar.md`](prompts/04-onde-procurar.md) + [`docs/onde-pesquisar.md`](docs/onde-pesquisar.md) | 🧠 tú |
 | 5 | Investigar con pruebas (enlace directo o HIPÓTESIS) | [`prompts/05-pesquisa-com-prova.md`](prompts/05-pesquisa-com-prova.md) | 🧠 tú + chat con navegación |
@@ -71,4 +71,4 @@ Las reglas cambiaron. Italia limitó la ciudadanía por descendencia en 2025 (De
 
 ---
 
-Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia)
+Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/)
