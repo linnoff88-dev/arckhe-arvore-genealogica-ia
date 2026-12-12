@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu árbol con IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/es/)
+[![Tu árbol con IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/guia/es/)
 
 ## Qué es
 
@@ -50,7 +50,7 @@ Toda persona nueva en el árbol necesita un registro con **nombre + fecha + luga
 ## Ejecutar el script
 
 ```bash
-git clone https://github.com/inematds/arvore-genealogica-ia
+git clone https://github.com/linnoff88-dev/arckhe-arvore-genealogica-ia
 cd arvore-genealogica-ia
 python3 scripts/arvore.py modelos/personas.csv --salida ejemplo.html       # familia ficticia
 python3 scripts/arvore.py mi-familia.csv --solo-confirmados --salida solo-pruebas.html
@@ -71,4 +71,4 @@ Las reglas cambiaron. Italia limitó la ciudadanía por descendencia en 2025 (De
 
 ---
 
-Contenido abierto y gratuito · [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/)
+Contenido abierto y gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arvore-genealogica-ia/)
